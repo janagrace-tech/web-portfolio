@@ -1,11 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-    
+  <main class="card">
+    <h1>Hi, I'm an Aspiring Web Developer</h1>
+    <p class="subtitle">IT Student • Philippines • Building Web Apps</p>
+
+    <section class="calculator">
+      <h2>Freelance Rate Calculator</h2>
+      <div class="input-group">
+        <label for="hourlyRate">Hourly Rate ($ USD)</label>
+        <input type="number" id="hourlyRate" value="8" min="1" />
+      </div>
+      <div class="input-group">
+        <label for="hoursPerWeek">Hours / Week</label>
+        <input type="number" id="hoursPerWeek" value="20" min="1" max="80" />
+      </div>
+      <button id="calcBtn">Calculate Monthly Pay</button>
+      <div id="result" class="result-box"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
